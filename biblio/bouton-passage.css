@@ -1,0 +1,7 @@
+/* D'après Uiverse.io, rrr63 (ancient-eel-92), licence MIT. Couleurs, taille et mouvement réduit adaptés au kit. */
+.btn { --plein: var(--accent); --creux: var(--sur-accent); position: relative; z-index: 0; overflow: hidden; }
+.cta .btn { --plein: var(--sur-accent); --creux: var(--accent); }
+.btn::before, .btn::after { content: ""; position: absolute; z-index: -1; top: -40%; left: -40%; width: 2.5rem; height: 180%; background: var(--creux); opacity: 0.3; transform: rotate(20deg); }
+.btn::after { opacity: 0.55; margin-left: -2.5rem; }
+.btn:is(:hover, :focus-visible)::before, .btn:is(:hover, :focus-visible)::after { left: 150%; transition: left 0.45s ease-in-out; }
+@media (prefers-reduced-motion: reduce) { .btn, .btn::before, .btn::after { transition: none; } }
